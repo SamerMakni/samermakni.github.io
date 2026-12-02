@@ -72,6 +72,9 @@
       <div id="content" class="content-section">
          <ul class="lista">
             <li>
+               <span onClick="mover('project_7', event)">Suspect Library</span>
+            </li>
+            <li>
                <span onClick="mover('project_1', event)">CidalsDB</span>
             </li>
             <li>
@@ -94,6 +97,18 @@
             </li>
 
          </ul>
+         <section id="project_7" class="hidden menusection">
+            <div class="project-links">
+               <a href="https://suspect-library.bittremieuxlab.org/" target="_blank">suspect-library.bittremieuxlab.org</a>
+               &nbsp;|&nbsp;
+               <a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15000441/v1" target="_blank">Preprint</a>
+            </div>
+            <br>
+            <img src="./assets/suspect_library.png" alt="Suspect Library web app" class="project-gif">
+            <p>
+               A web app for building custom nearest-neighbor suspect libraries. Upload the GNPS library-search results for your own reference library, and the annotations are propagated through a repository-scale molecular network to structurally related, unannotated MS/MS spectra, with the mass shifts between them explained by curated transformation tables.
+            </p>
+         </section>
          <section id="project_1" class="hidden menusection">
             <div class="project-links">
                <a href="https://github.com/Harigua/CidalsDB/tree/main" target="_blank">
